@@ -1,0 +1,22 @@
+{
+  "id": "e2a8c446-c202-475c-af08-7c9dc46492a3",
+  "slug": "akira",
+  "title": "Akira",
+  "tagline": "Akira",
+  "description": "Akira game kedua",
+  "genre": "RPG",
+  "platforms": "PC",
+  "players": "2",
+  "releaseLabel": "2027",
+  "imageUrl": "https://proxy-assets.etherthink.xyz/algorithmics/float-one.jpeg",
+  "logoUrl": "https://proxy-assets.etherthink.xyz/algorithmics/algorithmics-dark.png",
+  "trailerYoutubeId": "lTXsvlaivmU",
+  "linkUrl": null,
+  "order": 2,
+  "status": "published",
+  "createdAt": "2026-12-17T10:23:48.121Z",
+  "updatedAt": "2026-12-17T10:23:48.121Z",
+  "deletedAt": null,
+  "createdBy": "fikrizeronine@gmail.com",
+  "updatedBy": "fikrizeronine@gmail.com"
+}
