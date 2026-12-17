@@ -1,0 +1,22 @@
+{
+  "id": "f7a578e5-1d5f-4ca2-b67f-681bcd0ef0fb",
+  "slug": "crimson-draft",
+  "title": "Crimson Draft",
+  "tagline": "Masih dalam pengembangan.",
+  "description": "Game ketiga yang masih berstatus draft untuk pengujian.",
+  "genre": "RPG",
+  "platforms": "PC",
+  "players": "1 pemain",
+  "releaseLabel": "TBA",
+  "imageUrl": "https://proxy-assets.etherthink.xyz/etherthink/snacksly.webp",
+  "logoUrl": null,
+  "trailerYoutubeId": null,
+  "linkUrl": null,
+  "order": 2,
+  "status": "draft",
+  "createdAt": "2026-12-17T09:37:13.744Z",
+  "updatedAt": "2026-12-17T09:37:13.744Z",
+  "deletedAt": null,
+  "createdBy": "fikrizeronine@gmail.com",
+  "updatedBy": "fikrizeronine@gmail.com"
+}
