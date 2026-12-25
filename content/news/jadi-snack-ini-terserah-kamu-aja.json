@@ -80,6 +80,14 @@
       {
         "type": "p",
         "text": "terima kasih buat teman-teman yang udah nonton, gimana?, kalian pernah beli dan makan snack ini?, komentar aja yaa, like kalau suka, dan subscribe untuk mengikuti channel ini, karena aku akan membahas hal menarik kedepannya, selama masih bernafas, aku etherthink pamit undur diri, dan sampai jumpa di pembahasan selanjutnya."
+      },
+      {
+        "type": "image",
+        "url": "https://storage.etherthink.xyz/news/2026/acd57c8d-d6dc-4d70-a406-d96ea2d99e19.jpg",
+        "alt": "My reaction",
+        "caption": "reaction of etherthink",
+        "width": 735,
+        "height": 465
       }
     ],
     "references": [
@@ -90,7 +98,7 @@
     ]
   },
   "createdAt": "2026-12-17T09:03:52.640Z",
-  "updatedAt": "2026-12-17T09:06:15.310Z",
+  "updatedAt": "2026-12-25T16:20:48.485Z",
   "deletedAt": null,
   "createdBy": "fikrizeronine@gmail.com",
   "updatedBy": "fikrizeronine@gmail.com"
