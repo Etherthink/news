@@ -1,7 +1,7 @@
 {
   "id": "99ae80c8-abeb-4b9b-915d-3c5ad23d113a",
-  "slug": "apa-itu-uang-kertas-atau-fiat",
   "youtubeId": "IYD1e6ih0S0",
+  "slug": "apa-itu-uang-kertas-atau-fiat",
   "publishedAt": "2024-11-30",
   "tag": "Learningsly",
   "status": "published",
@@ -16,6 +16,14 @@
       {
         "type": "h2",
         "text": "Sejarah Uang"
+      },
+      {
+        "type": "image",
+        "url": "https://storage.etherthink.xyz/news/2026/5caecf3d-6f33-4417-9492-a8119538ff45.jpg",
+        "alt": "Zaman batu",
+        "caption": "Manusia purba ketok batu",
+        "width": 600,
+        "height": 400
       },
       {
         "type": "p",
@@ -239,7 +247,7 @@
     "references": []
   },
   "createdAt": "2026-12-27T15:38:19.317Z",
-  "updatedAt": "2026-12-27T15:38:19.317Z",
+  "updatedAt": "2026-12-27T15:42:10.732Z",
   "deletedAt": null,
   "createdBy": "fikrizeronine@gmail.com",
   "updatedBy": "fikrizeronine@gmail.com"
